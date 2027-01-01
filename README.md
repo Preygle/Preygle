@@ -22,17 +22,19 @@ Also: SQL, PyTorch Geometric, RAG, LoRA fine-tuning, local LLMs (GGUF), ComfyUI,
 ## Open-source contributions
 
 <!-- contributions:start -->
-**12 pull requests merged into 9 projects**
+**14 pull requests merged into 11 projects**
 
 | Project | Stars | What I changed |
 | :-- | :-- | :-- |
 | [**glances**](https://github.com/nicolargo/glances) | 34.2k | Replace the SystemV stats when service fails [#4120](https://github.com/nicolargo/glances/pull/4120) |
 | [**Horizon**](https://github.com/Thysrael/Horizon) | 25.1k | Return &lt;invalid-url&gt; when redacting malformed URLs [#585](https://github.com/Thysrael/Horizon/pull/585) |
+| [**oh-my-posh**](https://github.com/JanDeDobbeleer/oh-my-posh) | 23.9k | Return error when SetInformationJobObject fails [#8115](https://github.com/JanDeDobbeleer/oh-my-posh/pull/8115) |
 | [**witr**](https://github.com/pranshuparmar/witr) | 23.8k | Keep scanning ancestors for SSH_TTY after finding SSH IP [#305](https://github.com/pranshuparmar/witr/pull/305) |
 | [**nnn**](https://github.com/jarun/nnn) | 22.2k | Keep prepending '_' while destination exists [#2207](https://github.com/jarun/nnn/pull/2207) |
 | [**pyvideotrans**](https://github.com/jianchang512/pyvideotrans) | 20.3k | Return False early in real_vulkan_exists when Vulkan is unavailable [#1738](https://github.com/jianchang512/pyvideotrans/pull/1738) |
 | [**ddns-go**](https://github.com/jeessy2/ddns-go) | 17.8k | Replace loginUnlock ticker goroutines with mutex-guarded deadline [#1819](https://github.com/jeessy2/ddns-go/pull/1819) |
 | [**LunaTranslator**](https://github.com/HIllya51/LunaTranslator) | 15.0k | Handle IPv6/userinfo URLs, blank query values, and cookie flags [#2707](https://github.com/HIllya51/LunaTranslator/pull/2707) |
+| [**Detect-It-Easy**](https://github.com/horsicq/Detect-It-Easy) | 12.3k | Fix bitCount returning boolean instead of set-bit count [#486](https://github.com/horsicq/Detect-It-Easy/pull/486) |
 | [**ytDownloader**](https://github.com/aandrew-me/ytDownloader) | 11.0k | Handle &#64; in credentials/paths and bare IPv6 hosts in parseProxyUrl [#730](https://github.com/aandrew-me/ytDownloader/pull/730)<br>Skip dash-prefixed values in filterPlaylistArgs [#728](https://github.com/aandrew-me/ytDownloader/pull/728)<br>Omit --ffmpeg-location when ffmpegPath is empty [#727](https://github.com/aandrew-me/ytDownloader/pull/727)<br>Update -I=... playlist items in place on thumbnail retry [#726](https://github.com/aandrew-me/ytDownloader/pull/726) |
 | [**PrismML-Eng/llama.cpp**](https://github.com/PrismML-Eng/llama.cpp) | 1.2k | Dedicated mul_mat_vec shader for PTQ1_0 (~3x on the dequant path) [#252](https://github.com/PrismML-Eng/llama.cpp/pull/252) |
 
