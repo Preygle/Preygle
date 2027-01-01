@@ -8,7 +8,7 @@ Computer science student at VIT Chennai. I build AI tools that run on your own P
   <a href="https://www.linkedin.com/in/mohammad-owais-176789285/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
   <a href="https://leetcode.com/u/Preygle/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-24292f?style=for-the-badge&logo=leetcode"></a>
   <a href="https://www.codechef.com/users/preygle"><img alt="CodeChef" src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef"></a>
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Preygle&label=Profile+views&color=26a641&style=for-the-badge">
+  <img alt="Profile views since January 2027" src="https://komarev.com/ghpvc/?username=Preygle&label=Views+since+Jan+2027&color=26a641&style=for-the-badge">
 </p>
 
 ## Tech stack
