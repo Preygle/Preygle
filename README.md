@@ -2,7 +2,7 @@
 
 # Hi, I'm Mohammad Owais
 
-Computer science student at VIT Vellore. I build AI tools that run on your own PC, and I work with graph neural networks, reinforcement learning and RAG. I also fix bugs in open-source projects and test GPU software on AMD hardware.
+Computer science student at VIT Chennai. I build AI tools that run on your own PC, and I work with graph neural networks, reinforcement learning and RAG. I also fix bugs in open-source projects and test GPU software on AMD hardware.
 
 <p>
   <a href="https://www.linkedin.com/in/mohammad-owais-176789285/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
