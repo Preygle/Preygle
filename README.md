@@ -23,23 +23,29 @@ Also: SQL, PyTorch Geometric, RAG, LoRA fine-tuning, local LLMs (GGUF), ComfyUI,
 ## Open-source contributions
 
 <!-- contributions:start -->
-**14 pull requests merged into 11 projects**
+**21 pull requests merged into 17 projects**
 
 | Project | Stars | What I changed |
 | :-- | :-- | :-- |
+| [**llama.cpp**](https://github.com/ggml-org/llama.cpp) | 141.6k | Preserve array type in DMMV shader macros on MSVC 19.42 [#36444](https://github.com/ggml-org/llama.cpp/pull/36444) |
 | [**glances**](https://github.com/nicolargo/glances) | 34.2k | Replace the SystemV stats when service fails [#4120](https://github.com/nicolargo/glances/pull/4120) |
-| [**Horizon**](https://github.com/Thysrael/Horizon) | 25.1k | Return &lt;invalid-url&gt; when redacting malformed URLs [#585](https://github.com/Thysrael/Horizon/pull/585) |
+| [**PicGo**](https://github.com/Molunerfinn/PicGo) | 27.6k | Replace custom link placeholders in a single pass [#1489](https://github.com/Molunerfinn/PicGo/pull/1489) |
+| [**yfinance**](https://github.com/ranaroussi/yfinance) | 26.3k | Reject bool operands in numeric comparisons [#3210](https://github.com/ranaroussi/yfinance/pull/3210) |
+| [**Horizon**](https://github.com/Thysrael/Horizon) | 25.3k | Return &lt;invalid-url&gt; when redacting malformed URLs [#585](https://github.com/Thysrael/Horizon/pull/585) |
 | [**oh-my-posh**](https://github.com/JanDeDobbeleer/oh-my-posh) | 23.9k | Return error when SetInformationJobObject fails [#8115](https://github.com/JanDeDobbeleer/oh-my-posh/pull/8115) |
 | [**witr**](https://github.com/pranshuparmar/witr) | 23.8k | Keep scanning ancestors for SSH_TTY after finding SSH IP [#305](https://github.com/pranshuparmar/witr/pull/305) |
+| [**buzz**](https://github.com/chidiwilliams/buzz) | 23.8k | Skip zero-duration entries before fragment filtering [#1823](https://github.com/chidiwilliams/buzz/pull/1823) |
 | [**nnn**](https://github.com/jarun/nnn) | 22.2k | Keep prepending '_' while destination exists [#2207](https://github.com/jarun/nnn/pull/2207) |
-| [**pyvideotrans**](https://github.com/jianchang512/pyvideotrans) | 20.3k | Return False early in real_vulkan_exists when Vulkan is unavailable [#1738](https://github.com/jianchang512/pyvideotrans/pull/1738) |
+| [**pyvideotrans**](https://github.com/jianchang512/pyvideotrans) | 20.3k | Fall back to default codec and persist cache when all probes fail [#1739](https://github.com/jianchang512/pyvideotrans/pull/1739)<br>Return False early in real_vulkan_exists when Vulkan is unavailable [#1738](https://github.com/jianchang512/pyvideotrans/pull/1738) |
+| [**apprise**](https://github.com/caronc/apprise) | 18.4k | Encode ASCII headers whose folded lines exceed 998 chars [#2156](https://github.com/caronc/apprise/pull/2156) |
 | [**ddns-go**](https://github.com/jeessy2/ddns-go) | 17.8k | Replace loginUnlock ticker goroutines with mutex-guarded deadline [#1819](https://github.com/jeessy2/ddns-go/pull/1819) |
 | [**LunaTranslator**](https://github.com/HIllya51/LunaTranslator) | 15.0k | Handle IPv6/userinfo URLs, blank query values, and cookie flags [#2707](https://github.com/HIllya51/LunaTranslator/pull/2707) |
 | [**Detect-It-Easy**](https://github.com/horsicq/Detect-It-Easy) | 12.3k | Fix bitCount returning boolean instead of set-bit count [#486](https://github.com/horsicq/Detect-It-Easy/pull/486) |
 | [**ytDownloader**](https://github.com/aandrew-me/ytDownloader) | 11.0k | Handle &#64; in credentials/paths and bare IPv6 hosts in parseProxyUrl [#730](https://github.com/aandrew-me/ytDownloader/pull/730)<br>Skip dash-prefixed values in filterPlaylistArgs [#728](https://github.com/aandrew-me/ytDownloader/pull/728)<br>Omit --ffmpeg-location when ffmpegPath is empty [#727](https://github.com/aandrew-me/ytDownloader/pull/727)<br>Update -I=... playlist items in place on thumbnail retry [#726](https://github.com/aandrew-me/ytDownloader/pull/726) |
+| [**fq**](https://github.com/wader/fq) | 10.7k | Decode 32-bit and 64-bit wire values as little-endian [#1605](https://github.com/wader/fq/pull/1605) |
 | [**PrismML-Eng/llama.cpp**](https://github.com/PrismML-Eng/llama.cpp) | 1.2k | Dedicated mul_mat_vec shader for PTQ1_0 (~3x on the dequant path) [#252](https://github.com/PrismML-Eng/llama.cpp/pull/252) |
 
-**In review:** [llama.cpp](https://github.com/ggml-org/llama.cpp) [#36444](https://github.com/ggml-org/llama.cpp/pull/36444); [unsloth](https://github.com/unslothai/unsloth) [#27220](https://github.com/unslothai/unsloth/pull/27220), [#27207](https://github.com/unslothai/unsloth/pull/27207), [#27093](https://github.com/unslothai/unsloth/pull/27093)
+**In review:** [unsloth](https://github.com/unslothai/unsloth) [#27220](https://github.com/unslothai/unsloth/pull/27220), [#27207](https://github.com/unslothai/unsloth/pull/27207), [#27093](https://github.com/unslothai/unsloth/pull/27093)
 <!-- contributions:end -->
 
 **AMD testing:** I reproduce bugs and check patches on an RX 6700M for [ONNX Runtime](https://github.com/microsoft/onnxruntime/pull/34079#issuecomment-8157058099), [ROCm](https://github.com/ROCm/rocm-libraries/issues/17748#issuecomment-8157198717), [llama.cpp](https://github.com/ggml-org/llama.cpp/pull/35994#issuecomment-8153413870), [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes/pull/2102#issuecomment-8264034374) and [AMD's graphics drivers](https://github.com/GPUOpen-Drivers/AMD-Gfx-Drivers/issues/139#issuecomment-8236992976).
